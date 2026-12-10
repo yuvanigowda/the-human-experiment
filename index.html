@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Human Experiment</title>
+    <meta name="description" content="An interactive psychology lab: six mini-experiments that build your personal mind profile.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27><text y=%27.9em%27 font-size=%2790%27>🧠</text></svg>">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <a href="#" class="logo">
+            <span class="logo-mark">H.</span>
+            THE HUMAN EXPERIMENT
+        </a>
+
+        <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+
+        <div class="nav-links" id="nav-links">
+            <a href="#experiments">Experiments</a>
+            <a href="#report">Lab Report <span id="nav-count"></span></a>
+            <a href="#about">About</a>
+        </div>
+
+        <div class="nav-status">
+            <span class="status-dot"></span>
+            LAB ONLINE <span id="lab-clock"></span>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <main>
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">
+                    <span>01</span>
+                    AN INTERACTIVE PSYCHOLOGY LAB
+                </p>
+
+                <h1>
+                    HOW WELL<br>
+                    DO YOU KNOW<br>
+                    <span>YOUR MIND?</span>
+                </h1>
+
+                <p class="hero-description">
+                    Your brain makes thousands of decisions every day.
+                    But how much do you really understand about the
+                    way it works?
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#experiments" class="primary-btn">
+                        ENTER THE LAB <span>↗</span>
+                    </a>
+
+                    <span class="hero-note">
+                        NO PREPARATION REQUIRED.
+                        JUST YOUR MIND.
+                    </span>
+                </div>
+
+            </div>
+
+            <div class="hero-visual">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+                <div class="core">
+                    <span>H</span>
+                </div>
+
+                <div class="visual-label label-top">
+                    <span>●</span> COGNITION
+                </div>
+
+                <div class="visual-label label-bottom">
+                    EXPERIMENT NO. 001
+                </div>
+            </div>
+
+            <div class="hero-footer">
+                <span>MEMORY / PERCEPTION / ATTENTION / REACTION</span>
+                <span>SCROLL TO EXPLORE ↓</span>
+            </div>
+
+        </section>
+
+        <!-- EXPERIMENTS SECTION -->
+        <section class="experiments" id="experiments">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">02 / THE EXPERIMENTS</p>
+                    <h2>STEP INSIDE<br>YOUR MIND.</h2>
+                </div>
+
+                <p>
+                    Six experiments. Six different ways to discover
+                    something about how your mind works.
+                </p>
+            </div>
+
+            <div class="experiment-grid">
+
+                <article class="experiment-card">
+                    <span class="card-number">01 / ATTENTION</span>
+                    <div class="card-icon">◉</div>
+                    <h3>The Colour Trap</h3>
+                    <p>Can you trust what you see, or will your brain trick you?</p>
+                    <a href="#">START EXPERIMENT ↗</a>
+                </article>
+
+                <article class="experiment-card">
+                    <span class="card-number">02 / MEMORY</span>
+                    <div class="card-icon">▦</div>
+                    <h3>Memory Overload</h3>
+                    <p>How much information can your brain remember at once?</p>
+                    <a href="#">START EXPERIMENT ↗</a>
+                </article>
+
+                <article class="experiment-card">
+                    <span class="card-number">03 / REFLEX</span>
+                    <div class="card-icon">ϟ</div>
+                    <h3>Reflex Lab</h3>
+                    <p>How quickly can you react when the unexpected happens?</p>
+                    <a href="#">START EXPERIMENT ↗</a>
+                </article>
+
+                <article class="experiment-card">
+                    <span class="card-number">04 / PERCEPTION</span>
+                    <div class="card-icon">◈</div>
+                    <h3>Reality Glitch</h3>
+                    <p>Explore illusions that challenge what your eyes tell you.</p>
+                    <a href="#">START EXPERIMENT ↗</a>
+                </article>
+
+                <article class="experiment-card">
+                    <span class="card-number">05 / DECISIONS</span>
+                    <div class="card-icon">⌘</div>
+                    <h3>The Decision Room</h3>
+                    <p>Discover how you approach unexpected choices.</p>
+                    <a href="#">START EXPERIMENT ↗</a>
+                </article>
+
+                <article class="experiment-card">
+                    <span class="card-number">06 / COGNITION</span>
+                    <div class="card-icon">✳</div>
+                    <h3>Mind Games</h3>
+                    <p>Challenge your assumptions with unexpected brain teasers.</p>
+                    <a href="#">START EXPERIMENT ↗</a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- LAB REPORT -->
+        <section class="report" id="report">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">03 / YOUR LAB REPORT</p>
+                    <h2>WHAT YOUR<br>MIND SAYS.</h2>
+                </div>
+                <p>Every experiment feeds one profile. Finish three to unlock your mind archetype, six for the full picture.</p>
+            </div>
+            <div class="report-grid">
+                <div class="report-chart" id="report-chart"></div>
+                <div class="report-summary">
+                    <p class="subject-id" id="subject-id"></p>
+                    <div class="progress"><i id="progress-bar"></i></div>
+                    <h3 id="archetype"></h3>
+                    <p id="archetype-text"></p>
+                    <div class="report-actions">
+                        <button class="start-test" id="next-test">NEXT EXPERIMENT ↗</button>
+                        <button class="start-test alt" id="copy-report">COPY SUMMARY</button>
+                        <button class="start-test alt" id="reset-report">RESET LAB</button>
+                    </div>
+                </div>
+            </div>
+            <ul class="insight-list" id="insight-list"></ul>
+            <p class="report-note">For fun and curiosity only. Six mini-games can't diagnose anything or define who you are.</p>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="about" id="about">
+            <p class="eyebrow">04 / THE PURPOSE</p>
+            <h2>THE MOST INTERESTING<br>THING TO STUDY IS <span>YOU.</span></h2>
+            <p>
+                The Human Experiment is an interactive educational
+                experience exploring memory, attention, perception
+                and decision-making through simple psychological games.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <span>THE HUMAN EXPERIMENT © 2026</span>
+        <span>UNDERSTAND YOUR MIND. QUESTION EVERYTHING.</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
